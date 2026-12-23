@@ -53,7 +53,7 @@
 #define DISPLAY_MIRROR_Y true
 
 
-// A MCP Test: Control a lamp
+// External LED (active high): GPIO18 -> resistor -> LED -> GND
 #define LAMP_GPIO GPIO_NUM_18
 
 #endif // _BOARD_CONFIG_H_

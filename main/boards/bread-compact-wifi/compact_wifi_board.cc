@@ -153,7 +153,7 @@ private:
 
     // 物联网初始化，逐步迁移到 MCP 协议
     void InitializeTools() {
-        static LampController lamp(LAMP_GPIO);
+        static LampController lamp(LAMP_GPIO, "external LED lamp (外接 LED 灯)");
     }
 
 public:
